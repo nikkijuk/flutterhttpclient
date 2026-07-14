@@ -16,7 +16,7 @@ workspace:
   - packages/services/post_api_service
 
 dev_dependencies:
-  melos: ^7.3.0
+  melos: ^8.2.2
   very_good_analysis: ^10.0.0
 
 flutter:
