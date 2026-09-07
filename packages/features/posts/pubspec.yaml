@@ -24,4 +24,4 @@ dev_dependencies:
     sdk: flutter
   freezed: ^3.0.6
   mocktail: ^1.0.4
-  very_good_analysis: ^10.0.0
+  very_good_analysis: ^11.0.0
